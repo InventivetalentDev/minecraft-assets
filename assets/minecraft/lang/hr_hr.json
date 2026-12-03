@@ -8599,7 +8599,7 @@
     "telemetry.property.operating_system.title": "Operacijski sustav",
     "telemetry.property.opt_in.title": "Pristanak na neobavezne podatke",
     "telemetry.property.p2p_connection_failure_stage.title": "Stadij neuspjeha",
-    "telemetry.property.p2p_connection_ice_connect_time_ms.title": "Interactive Connectivity Establishment (ICE) Connect Time (Milliseconds)",
+    "telemetry.property.p2p_connection_ice_connect_time_ms.title": "Interactive Connectivity Establishment (ICE) – vrijeme povezanosti (milisekunde)",
     "telemetry.property.p2p_connection_ice_path.title": "Interactive Connectivity Establishment (ICE) Path",
     "telemetry.property.p2p_connection_local_candidate_type.title": "Vrsta lokalnog kandidata",
     "telemetry.property.p2p_connection_remote_candidate_type.title": "Vrsta udaljenog kandidata",

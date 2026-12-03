@@ -3474,7 +3474,7 @@
     "death.attack.cramming": "%1$s összepréselődött a tömegben",
     "death.attack.cramming.player": "%2$s agyontaposta %s$1 játékost",
     "death.attack.dragonBreath": "%1$s megsült a Végzetsárkány leheletében",
-    "death.attack.dragonBreath.player": "%2$s megsütötte %1$s játékost a Végzetsárkány lehelletében",
+    "death.attack.dragonBreath.player": "%2$s megsütötte %1$s játékost a Végzetsárkány leheletében",
     "death.attack.drown": "%1$s megfulladt",
     "death.attack.drown.player": "%1$s megfulladt, miközben %2$s elől menekült",
     "death.attack.dryout": "%1$s belehalt a kiszáradásba",
