@@ -1,0 +1,18 @@
+{
+    "id": "26.4-rc-2",
+    "name": "26.4 Release Candidate 2",
+    "world_version": 5135,
+    "series_id": "main",
+    "protocol_version": 1073742177,
+    "pack_version": {
+        "resource_major": 104,
+        "resource_minor": 0,
+        "data_major": 129,
+        "data_minor": 0
+    },
+    "build_time": "2026-12-07T15:19:12+00:00",
+    "java_component": "java-runtime-epsilon",
+    "java_version": 25,
+    "stable": false,
+    "use_editor": false
+}
