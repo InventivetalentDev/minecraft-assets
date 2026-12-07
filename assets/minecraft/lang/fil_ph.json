@@ -392,7 +392,7 @@
     "argument.range.swapped": "Hindi dapat mas malaki ang min sa max",
     "argument.resource.invalid_type": "Elemento '%s' ay may maling tipo '%s' (inaasahan '%s')",
     "argument.resource.not_found": "Hindi kaya mahanap ang elemento '%s' na tipong '%s'",
-    "argument.resource.validation_failed": "Argument validation failed, see log file for details",
+    "argument.resource.validation_failed": "Nabigo ang pagpapatunay ng argumento, tingnan ang log file para sa detalya",
     "argument.resource_or_id.failed_to_parse": "Nabigong i-parse ang estruktura: %s",
     "argument.resource_or_id.invalid": "Imbalidong ID o tag",
     "argument.resource_or_id.no_such_element": "Hindi mahanap ang elementong '%s' sa rehistrong '%s'",
