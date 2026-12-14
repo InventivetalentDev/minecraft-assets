@@ -1331,7 +1331,7 @@
     "block.minecraft.beacon.primary": "Pŵer Cynradd",
     "block.minecraft.beacon.secondary": "Pŵer Eilaidd",
     "block.minecraft.bed.no_sleep": "Gallwch ond gysgu gyda'r nos neu yn ystod storm",
-    "block.minecraft.bed.not_safe": "Ni allwch gysgu nawr, mae bwystfilod sy'n agos",
+    "block.minecraft.bed.not_safe": "Ni allwch gysgu nawr, mae bwystfilod yn agos",
     "block.minecraft.bed.obstructed": "Mae'r gwely hwn wedi'i rhwystro",
     "block.minecraft.bed.occupied": "Mae'r gwely yma wedi meddiannu",
     "block.minecraft.bed.too_far_away": "Ni allwch gysgu nawr, mae'r gwely'n rhy bell",

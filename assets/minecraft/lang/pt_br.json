@@ -3103,7 +3103,7 @@
     "commands.scoreboard.players.display.numberFormat.set.success.multiple": "Você alterou o formato numérico para %s entidades em %s",
     "commands.scoreboard.players.display.numberFormat.set.success.single": "Você alterou o formato numérico de %s em %s",
     "commands.scoreboard.players.enable.failed": "Nada mudou. Esse gatilho já está ativado",
-    "commands.scoreboard.players.enable.invalid": "A função enable só funciona em objetivos do tipo trigger",
+    "commands.scoreboard.players.enable.invalid": "A função enable só funciona em objetivos do tipo \"trigger\"",
     "commands.scoreboard.players.enable.success.multiple": "Você ativou o gatilho %s em %s entidades",
     "commands.scoreboard.players.enable.success.single": "Você ativou o gatilho %s em %s",
     "commands.scoreboard.players.get.null": "Você não pode obter o valor de %s para %s porque não foi definido",
@@ -8799,7 +8799,7 @@
     "upgradeWorld.progress.type.files": "Movendo arquivos",
     "upgradeWorld.progress.type.legacy_structures": "Atualizando estruturas antigas",
     "upgradeWorld.progress.type.regions": "Atualizando regiões",
-    "upgradeWorld.symlink.message": "O mundo selecionado contém links simbólicos. \nAs etapas necessárias para atualizar o mundo para a versão atual são incompatíveis com o uso de links simbólicos. Resolva esse problema antes de atualizá-lo.",
+    "upgradeWorld.symlink.message": "O mundo selecionado contém links simbólicos.\nAs etapas necessárias para atualizar o mundo para a versão atual são incompatíveis com o uso de links simbólicos. Resolva esse problema antes de atualizá-lo.",
     "upgradeWorld.symlink.title": "Você não pode atualizar o mundo",
     "upgradeWorld.title": "Atualizando arquivos do mundo"
 }
