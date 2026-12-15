@@ -359,7 +359,7 @@
     "argument.gamemode.invalid": "Nepoznati način igre: %s",
     "argument.hexcolor.invalid": "Nevažeći hex kod boje \"%s\"",
     "argument.id.invalid": "Nevažeći ID",
-    "argument.id.unknown": "Nepoznati ID: %s",
+    "argument.id.unknown": "Nepoznati ID „%s“",
     "argument.integer.big": "Cijeli broj ne smije biti veći od %s, nađeno %s",
     "argument.integer.low": "Cijeli broj ne smije biti manji od %s, nađeno %s",
     "argument.item.id.invalid": "Nepoznati predmet „%s“",
