@@ -6527,7 +6527,7 @@
     "narrator.position.slot": "%2$s 個中的第 %1$s 個",
     "narrator.position.tab": "已選擇第 %s 個頁籤，共 %s 個",
     "narrator.position.tab.index": "%2$s 個頁籤中的第 %1$s 個",
-    "narrator.position.tab.named": "已選擇%1$s的 %2$s",
+    "narrator.position.tab.named": "已選擇 %1$s 的 %2$s",
     "narrator.ready_to_play": "準備就緒",
     "narrator.screen.title": "標題畫面",
     "narrator.screen.usage": "使用滑鼠游標或是 Tab 鍵選擇元素",

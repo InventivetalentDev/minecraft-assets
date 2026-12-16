@@ -382,7 +382,7 @@
     "argument.pos.missing.double": "Očekivana koordinata",
     "argument.pos.missing.int": "Očekivana pozicija bloka",
     "argument.pos.mixed": "Nemoguće miješanje svijeta i lokalnih koordinata (sve mora ili koristiti ^ ili ne)",
-    "argument.pos.outofbounds": "Taj položaj je izvan dopuštenih granica.",
+    "argument.pos.outofbounds": "Taj položaj je izvan dopuštenih granica",
     "argument.pos.outofworld": "Taj položaj je van ovog svijeta!",
     "argument.pos.unloaded": "Pozicija nije učitana",
     "argument.pos2d.incomplete": "Nedovršeno (očekuju se 2 koordinate)",
