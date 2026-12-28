@@ -7120,7 +7120,7 @@
     "realms.missing.snapshot.error.text": "Realms nu este compatibil cu snapshoturile",
     "recipe.notFound": "Rețetă necunoscută: „%s”",
     "recipe.toast.description": "Vezi cartea de rețete",
-    "recipe.toast.title": "Rețetă,e nouă,i deblocată,e!",
+    "recipe.toast.title": "Rețetă,e deblocată,e!",
     "recipe_book_category.minecraft.blast_furnace_blocks": "Blocuri",
     "recipe_book_category.minecraft.blast_furnace_misc": "Diverse",
     "recipe_book_category.minecraft.crafting_building_blocks": "Blocuri de construcție",

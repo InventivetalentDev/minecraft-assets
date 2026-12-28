@@ -6331,7 +6331,7 @@
     "multiplayer.status.quitting": "Zaključevanje",
     "multiplayer.status.request_handled": "Zahteva za status je bila obdelana",
     "multiplayer.status.unknown": "???",
-    "multiplayer.status.unrequested": "Prejeto nezaželeno stanje",
+    "multiplayer.status.unrequested": "Prejeto je bilo nezahtevano stanje",
     "multiplayer.status.version.narration": "Verzija strežnika: %s",
     "multiplayer.stopSleeping": "Zapusti posteljo",
     "multiplayer.texturePrompt.failure.line1": "Paket sredstev strežnika nemore biti uporabljen",
